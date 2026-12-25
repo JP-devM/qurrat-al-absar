@@ -1,0 +1,5 @@
+# Working files stay local for now; only the reader is published.
+/tools/
+/data/
+/NOTES.md
+/build.py
